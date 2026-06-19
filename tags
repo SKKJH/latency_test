@@ -1,0 +1,66 @@
+!_TAG_FILE_FORMAT	2	/extended format; --format=1 will not append ;" to lines/
+!_TAG_FILE_SORTED	1	/0=unsorted, 1=sorted, 2=foldcase/
+!_TAG_PROGRAM_AUTHOR	Darren Hiebert	/dhiebert@users.sourceforge.net/
+!_TAG_PROGRAM_NAME	Exuberant Ctags	//
+!_TAG_PROGRAM_URL	http://ctags.sourceforge.net	/official site/
+!_TAG_PROGRAM_VERSION	5.9~svn20110310	//
+GiB	del_work.py	/^GiB = 1024 * 1024 * 1024$/;"	v
+GiB	mk_work.py	/^GiB = 1024 * 1024 * 1024$/;"	v
+MiB	mk_work.py	/^MiB = 1024 * 1024$/;"	v
+STOP_REQUESTED	mk_work.py	/^STOP_REQUESTED = False$/;"	v
+append_check	trim_exp.sh	/^append_check() {$/;"	f
+check_discard_support	trim_exp.sh	/^check_discard_support() {$/;"	f
+choose_sizes	mk_work.py	/^def choose_sizes(target: int, sizes: list[int], weights: list[int], rng: random.Random) -> list[int]:$/;"	f
+cleanup_bg	trim_exp.sh	/^cleanup_bg() {$/;"	f
+count_bytes	trim_exp.sh	/^count_bytes() {$/;"	f
+count_files	trim_exp.sh	/^count_files() {$/;"	f
+ensure_dirs	mk_work.py	/^def ensure_dirs(base_dir: Path, dir_count: int) -> None:$/;"	f
+final_read	trim_exp.sh	/^final_read() {$/;"	f
+fstrim_loop	trim_exp.sh	/^fstrim_loop() {$/;"	f
+gen_wml	trim_exp.sh	/^gen_wml() {$/;"	f
+human_size	mk_work.py	/^def human_size(n: int) -> str:$/;"	f
+load_manifest	del_work.py	/^def load_manifest(path: Path) -> list[tuple[str, int, int]]:$/;"	f
+log	trim_exp.sh	/^log() {$/;"	f
+log_line	mk_work.py	/^def log_line(logf: TextIO | None, msg: str) -> None:$/;"	f
+log_tree_state	trim_exp.sh	/^log_tree_state() {$/;"	f
+main	del_work.py	/^def main() -> None:$/;"	f
+main	mk_wml.py	/^def main() -> None:$/;"	f
+main	mk_work.py	/^def main() -> None:$/;"	f
+main	trim_exp.sh	/^main() {$/;"	f
+make_all_work	trim_exp.sh	/^make_all_work() {$/;"	f
+mkfs_mount	trim_exp.sh	/^mkfs_mount() {$/;"	f
+need_cmd	trim_exp.sh	/^need_cmd() {$/;"	f
+on_signal	mk_work.py	/^def on_signal(signum, frame):$/;"	f
+parse_size	mk_work.py	/^def parse_size(text: str) -> int:$/;"	f
+pid_alive	del_work.py	/^def pid_alive(pid: int) -> bool:$/;"	f
+pop_random	del_work.py	/^def pop_random(pool: list[tuple[str, int, int]], rng: random.Random) -> tuple[str, int, int]:$/;"	f
+prepare_host	trim_exp.sh	/^prepare_host() {$/;"	f
+proc_block	mk_wml.py	/^def proc_block(sid: int, threads: int) -> str:$/;"	f
+python_calc	trim_exp.sh	/^python_calc() {$/;"	f
+record_meta	trim_exp.sh	/^record_meta() {$/;"	f
+remove_stale_parts	mk_work.py	/^def remove_stale_parts(base_dir: Path) -> None:$/;"	f
+report_work_ready	trim_exp.sh	/^report_work_ready() {$/;"	f
+require_root	trim_exp.sh	/^require_root() {$/;"	f
+run_nvme_read	trim_exp.sh	/^run_nvme_read() {$/;"	f
+running_read	trim_exp.sh	/^running_read() {$/;"	f
+runtime_mount_opts	trim_exp.sh	/^runtime_mount_opts() {$/;"	f
+setup_mount_opts	trim_exp.sh	/^setup_mount_opts() {$/;"	f
+should_stop	mk_work.py	/^def should_stop(stop_file: Path | None) -> bool:$/;"	f
+size_expr	mk_wml.py	/^def size_expr(mode: str, mean_kib: int) -> str:$/;"	f
+smallest_wk_size	trim_exp.sh	/^smallest_wk_size() {$/;"	f
+split_threads	mk_wml.py	/^def split_threads(total: int, parts: int) -> list[int]:$/;"	f
+start_delete	trim_exp.sh	/^start_delete() {$/;"	f
+start_filebench	trim_exp.sh	/^start_filebench() {$/;"	f
+start_fstrim	trim_exp.sh	/^start_fstrim() {$/;"	f
+start_sleep_watch	trim_exp.sh	/^start_sleep_watch() {$/;"	f
+start_work_creator	trim_exp.sh	/^start_work_creator() {$/;"	f
+stop_work_creator	trim_exp.sh	/^stop_work_creator() {$/;"	f
+umount_if_needed	trim_exp.sh	/^umount_if_needed() {$/;"	f
+validate_paths	trim_exp.sh	/^validate_paths() {$/;"	f
+wait_for_pid_exit	trim_exp.sh	/^wait_for_pid_exit() {$/;"	f
+wait_for_running	trim_exp.sh	/^wait_for_running() {$/;"	f
+work_summary_field	trim_exp.sh	/^work_summary_field() {$/;"	f
+write_file	mk_work.py	/^def write_file(path: Path, size_bytes: int, block_size: int = MiB) -> None:$/;"	f
+write_result	trim_exp.sh	/^write_result() {$/;"	f
+write_run	mk_wml.py	/^def write_run($/;"	f
+write_summary	mk_work.py	/^def write_summary(path: Path, *, files: int, bytes_written: int, target_bytes: int, stop_reason: str, complete: bool) -> None:$/;"	f
